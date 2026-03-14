@@ -8,7 +8,7 @@ const USER_INITIALS = "PV";
 interface UserDropdownProps {
   variant?: "default" | "avatarOnly";
 }
-
+//test 
 export default function UserDropdown({ variant = "default" }: UserDropdownProps) {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -170,7 +170,7 @@ export default function UserDropdown({ variant = "default" }: UserDropdownProps)
       </div>
     );
   }
-
+ 
   return (
     <div className="relative">
       <button
